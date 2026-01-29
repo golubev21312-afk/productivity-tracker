@@ -188,11 +188,11 @@ REACT_APP_API_URL=http://localhost:3001/api
 
 ## 📝 Лицензия
 
-Этот проект распространяется под лицензией MIT. См. файл `LICENSE` для деталей.
+Доступ свободный
 
 ## 👨‍💻 Автор
 
-Ваше имя - [GitHub](https://github.com/your-username)
+Golubev Andrey
 
 ## 🙏 Благодарности
 
@@ -202,8 +202,8 @@ REACT_APP_API_URL=http://localhost:3001/api
 
 ## 📧 Контакты
 
-- Email: your.email@example.com
-- Telegram: @your_telegram
+- Email: golubev21312@gmail.com
+- Telegram: @blac_aqua94
 
 ---
 
